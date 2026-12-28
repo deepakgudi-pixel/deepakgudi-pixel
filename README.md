@@ -25,6 +25,4 @@ A shift swap should show up immediately. Last month’s payroll should stay exac
 
 ---
 
-**In the studio** · I produce electro in Ableton Live and build custom devices with Max for Live.
-
 **Open to remote frontend and full-stack roles.** [Let’s talk ↗](https://deepakgudi.vercel.app/#contact)
