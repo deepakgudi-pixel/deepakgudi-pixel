@@ -1,4 +1,4 @@
-# Deepak Gudi · Frontend Engineer
+# Deepak Gudi · Software Developer
 
 **[Portfolio](https://deepakgudi.vercel.app)**　/　**[Try Archflow](https://arch-flow.vercel.app)**　/　**[Get in touch](https://deepakgudi.vercel.app/#contact)**
 
@@ -29,7 +29,3 @@ A shift swap should show up immediately. Last month’s payroll should stay exac
 | [CosmosLive](https://github.com/deepakgudi-pixel/cosmoslive) | Follow the ISS, track Starlink satellites and count down to the next launch in one Next.js dashboard. |
 | [Recall](https://github.com/deepakgudi-pixel/recall) | Search Notion notes from the terminal with a Go API, Python indexing and pgvector. |
 | [PrepAI](https://github.com/deepakgudi-pixel/prepai) | Turn a fridge photo into a pantry list, then plan a week of meals around nutrition goals. |
-
----
-
-**Open to remote frontend and full-stack roles.** [Let’s talk ↗](https://deepakgudi.vercel.app/#contact)
