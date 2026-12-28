@@ -4,7 +4,15 @@
 
 I build interactive tools with **React, Next.js and TypeScript**. My favorite problems start with a question about the interface and take me all the way down to the database.
 
-## Two projects to explore
+## [Sentinel](https://github.com/deepakgudi-pixel/Sentinel) · Local code review on save
+
+I built Sentinel to catch security issues while the code is still in your editor. Save a file and it checks for exposed secrets, cross-site scripting and SQL injection. The checks run locally without an API key.
+
+**AI review is optional.** A custom MCP server lets you request a fix, inspect the proposed change and decide whether to apply it.
+
+[Explore the code →](https://github.com/deepakgudi-pixel/Sentinel)　/　[Run the local demo →](https://github.com/deepakgudi-pixel/Sentinel#see-it-in-action)
+
+## Selected web apps
 
 ### [Archflow](https://github.com/deepakgudi-pixel/arch-flow)　·　Visual system design
 
@@ -19,7 +27,6 @@ A shift swap should show up immediately. Last month’s payroll should stay exac
 | Project | What you can do with it |
 | :--- | :--- |
 | [CosmosLive](https://github.com/deepakgudi-pixel/cosmoslive) | Follow the ISS, track Starlink satellites and count down to the next launch in one Next.js dashboard. |
-| [Sentinel](https://github.com/deepakgudi-pixel/Sentinel) | Review security findings as you save files and approve suggested fixes before they touch your code. |
 | [Recall](https://github.com/deepakgudi-pixel/recall) | Search Notion notes from the terminal with a Go API, Python indexing and pgvector. |
 | [PrepAI](https://github.com/deepakgudi-pixel/prepai) | Turn a fridge photo into a pantry list, then plan a week of meals around nutrition goals. |
 
