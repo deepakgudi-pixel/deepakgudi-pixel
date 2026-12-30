@@ -26,6 +26,7 @@ A shift swap should show up immediately. Last month’s payroll should stay exac
 
 | Project | What you can do with it |
 | :--- | :--- |
+| [ThreatLens](https://github.com/deepakgudi-pixel/Threatlens) | Look up an IP address or domain in your terminal and get a weighted verdict from six threat intelligence sources. |
 | [CosmosLive](https://github.com/deepakgudi-pixel/cosmoslive) | Follow the ISS, track Starlink satellites and count down to the next launch in one Next.js dashboard. |
 | [Recall](https://github.com/deepakgudi-pixel/recall) | Search Notion notes from the terminal with a Go API, Python indexing and pgvector. |
 | [PrepAI](https://github.com/deepakgudi-pixel/prepai) | Turn a fridge photo into a pantry list, then plan a week of meals around nutrition goals. |
