@@ -1,39 +1,40 @@
 # Deepak Gudi · Software Developer
 
-**[Portfolio](https://deepakgudi.vercel.app)**　/　**[Try Archflow](https://arch-flow.vercel.app)**　/　**[Get in touch](https://deepakgudi.vercel.app/#contact)**
+I build **developer tools and full-stack web apps**. My work spans React and TypeScript interfaces, Node.js and Go services, and Python data pipelines.
 
-I build interactive tools with **React, Next.js and TypeScript**. My favorite problems start with a question about the interface and take me all the way down to the database.
+I like giving people a way to check what software tells them. In **Sentinel**, you review the patch. In **ThreatLens**, you see how much evidence supports a risk score. In **Recall**, you can read the notes behind an AI answer.
 
-## [Sentinel](https://github.com/deepakgudi-pixel/Sentinel) · Local code review on save
+[Portfolio](https://deepakgudi.vercel.app)　/　[Try Archflow](https://arch-flow.vercel.app)　/　[Get in touch](https://deepakgudi.vercel.app/#contact)
 
-I built Sentinel to catch security issues while the code is still in your editor. Save a file and it checks for exposed secrets, cross-site scripting and SQL injection. The checks run locally without an API key.
+## [Sentinel](https://github.com/deepakgudi-pixel/Sentinel) · Code review on save
 
-**AI review is optional.** A custom MCP server lets you request a fix, inspect the proposed change and decide whether to apply it.
+Save a file and Sentinel checks for exposed secrets, cross-site scripting and SQL injection. I built the local checks with **Node.js and Tree-sitter** so they run without an AI key.
 
-[Explore the code →](https://github.com/deepakgudi-pixel/Sentinel)　/　[Run the local demo →](https://github.com/deepakgudi-pixel/Sentinel#see-it-in-action)
+For suggested fixes, I built a custom **MCP server**. You can inspect each proposed edit and approve or reject it before Sentinel writes to disk.
+
+[Run the local demo →](https://github.com/deepakgudi-pixel/Sentinel#see-it-in-action)　/　[Source code →](https://github.com/deepakgudi-pixel/Sentinel)
 
 ## [ThreatLens](https://github.com/deepakgudi-pixel/Threatlens) · Threat intelligence in the terminal
 
-I built ThreatLens to answer two questions about a suspicious IP address or domain. What do the threat feeds say, and how much evidence backs up the verdict?
+**A low risk score means less when only one feed responds.** I built this Python CLI to show a 0–100 risk score alongside a separate confidence rating based on feed coverage.
 
-The Python CLI queries six sources in parallel. **Risk and confidence are separate.** Threat feeds determine the 0–100 score, while coverage determines confidence. Location and registration details appear alongside the verdict without affecting it.
+ThreatLens checks an IP address or domain against six sources in parallel. Only threat feeds affect the score. Registration and location data give the analyst context.
 
-[Explore the code →](https://github.com/deepakgudi-pixel/Threatlens)　/　[View a sample report →](https://github.com/deepakgudi-pixel/Threatlens/blob/main/docs/preview.svg)
+[View a sample report →](https://github.com/deepakgudi-pixel/Threatlens/blob/main/docs/preview.svg)　/　[Source code →](https://github.com/deepakgudi-pixel/Threatlens)
 
-## Selected web apps
+## [Recall](https://github.com/deepakgudi-pixel/recall) · Ask questions across your Notion notes
 
-### [Archflow](https://github.com/deepakgudi-pixel/arch-flow)　·　Visual system design
+Ask a question from the terminal and Recall can show you **the exact passages behind the answer**, along with how closely each matched your question.
 
-How do you review an architecture diagram without losing your place? I made review findings clickable so you can jump straight to the component that needs attention. A set of rules checks the AI-generated diagram for issues like disconnected nodes.
+I built a **Python** pipeline that splits notes into overlapping passages and stores their embeddings in **PostgreSQL with pgvector**. A **Go API** finds the closest passages by cosine distance and sends them to the language model with your question.
 
-### [ShiftSync](https://github.com/deepakgudi-pixel/shiftsync)　·　Real-time scheduling
+[See how retrieval works →](https://github.com/deepakgudi-pixel/recall#how-it-works)　/　[Source code →](https://github.com/deepakgudi-pixel/recall)
 
-A shift swap should show up immediately. Last month’s payroll should stay exactly as it was. I used Socket.IO for live team updates and stored a snapshot of pay rates and overtime rules with each payroll run.
+## Web applications
 
-## More work
-
-| Project | What you can do with it |
+| Project | What I built |
 | :--- | :--- |
-| [CosmosLive](https://github.com/deepakgudi-pixel/cosmoslive) | Follow the ISS, track Starlink satellites and count down to the next launch in one Next.js dashboard. |
-| [Recall](https://github.com/deepakgudi-pixel/recall) | Search Notion notes from the terminal with a Go API, Python indexing and pgvector. |
-| [PrepAI](https://github.com/deepakgudi-pixel/prepai) | Turn a fridge photo into a pantry list, then plan a week of meals around nutrition goals. |
+| [Archflow](https://github.com/deepakgudi-pixel/arch-flow) | An interactive system design tool. Click a review finding to jump to the affected component in an AI-generated diagram. [Try it live →](https://arch-flow.vercel.app) |
+| [ShiftSync](https://github.com/deepakgudi-pixel/shiftsync) | A scheduling app that broadcasts shift swaps over Socket.IO and snapshots pay rates and overtime rules so later changes preserve payroll history. |
+| [CosmosLive](https://github.com/deepakgudi-pixel/cosmoslive) | A Next.js dashboard for tracking the ISS and Starlink satellites alongside upcoming launches and NASA imagery. |
+| [PrepAI](https://github.com/deepakgudi-pixel/prepai) | A meal planner that turns a fridge photo into a pantry list and builds a weekly menu around nutrition goals. |
