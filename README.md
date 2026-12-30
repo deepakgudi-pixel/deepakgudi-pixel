@@ -1,9 +1,5 @@
 # Deepak Gudi · Software Developer
 
-I build **developer tools and full-stack web apps**. My work spans React and TypeScript interfaces, Node.js and Go services, and Python data pipelines.
-
-I like giving people a way to check what software tells them. In **Sentinel**, you review the patch. In **ThreatLens**, you see how much evidence supports a risk score. In **Recall**, you can read the notes behind an AI answer.
-
 [Portfolio](https://deepakgudi.vercel.app)　/　[Try Archflow](https://arch-flow.vercel.app)　/　[Get in touch](https://deepakgudi.vercel.app/#contact)
 
 ## [Sentinel](https://github.com/deepakgudi-pixel/Sentinel) · Code review on save
