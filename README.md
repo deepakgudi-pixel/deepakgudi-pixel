@@ -1,7 +1,5 @@
 # Deepak Gudi · Software Developer
 
-[Portfolio](https://deepakgudi.vercel.app)　/　[Try Archflow](https://arch-flow.vercel.app)　/　[Get in touch](https://deepakgudi.vercel.app/#contact)
-
 ## [Sentinel](https://github.com/deepakgudi-pixel/Sentinel) · Code review on save
 
 Save a file and Sentinel checks for exposed secrets, cross-site scripting and SQL injection. I built the local checks with **Node.js and Tree-sitter** so they run without an AI key.
